@@ -1,0 +1,51 @@
+{
+  "authority": "Claude Code global rules and personal skills only",
+  "date": "2026-11-16",
+  "git_commit": "d17f99d446607953b3511d368f5c9768aaf9737f",
+  "source_sha256": {
+    "CLAUDE.md": "68a605bce35f96780a47fbb32cfae6e650d3128f4db835b618c996a65557e1de",
+    "refs/go.md": "a6bf000e6da2c611f6caca0b739ab76a19ad8f56b752c7cb29338a0b2982c849",
+    "refs/python.md": "722f0e31177853128fa19843e4d66d715461fd817bc82f87c446ae949fdebab0",
+    "refs/shell.md": "b266a1ec513f90dbe9f0658e958b76f031fa5a4f1d0e8c2868afacbc32c7cd2d",
+    "skills/new-project-workflow/SKILL.md": "2a4383223106a9f0eed4857e7c8ba320c50a2677a7e162cf37645ccb4bb5ce09",
+    "skills/sediment-to-claude-md/SKILL.md": "d97d337be1517422468a7d541b98b5e0bcc8fb99cbcea244415ffa89c1c76c0d",
+    "skills/git-workflow/SKILL.md": "83c6865d94ef220f4e06fef4b55ba758555846dc7d9c08d1ee42286d1e85ab0f",
+    "skills/mine-achievements/SKILL.md": "dcef5808df3e89125cddc286a2e560c97690a064f2d965e7c23d72a798e4fc74",
+    "skills/map-system/SKILL.md": "dcf846637868551d2ea2d8676d0d50ed3e72d25bcb875437fefcddec69d71a82",
+    "skills/explain-project/SKILL.md": "e6680a2278828272be1f50cf8e8a5717097273fbd1ddaac2c5eed74154a5bc16",
+    "skills/mine-achievements/scripts/extract_sessions.py": "a56d2ae2fa804917a6c2d6f681b6a4c8c5570951bde57ed58d2abeae38cdf746"
+  },
+  "changes": {
+    "RULES": "Generalize client names, paths and delegation syntax; move concrete values to clients.py; add user-requested shared maintenance responsibility.",
+    "unchanged": [
+      "refs/python.md",
+      "refs/go.md",
+      "refs/shell.md",
+      "skills/map-system/SKILL.md",
+      "skills/explain-project/SKILL.md",
+      "skills/new-project-workflow/SKILL.md",
+      "skills/git-workflow/SKILL.md"
+    ],
+    "sediment": "Rename to sediment-global-rules; preserve workflow while removing client-specific coordinates.",
+    "mine-achievements": "Preserve workflow; move session parser and retention specifics to clients.py."
+  },
+  "excluded_sources": [
+    "Other clients old global rules/skills",
+    "Project rules/skills",
+    "Disabled plugin caches and trash"
+  ],
+  "third_party_skills": {
+    "frontend-design": {
+      "authority": "Claude Code installed plugin; explicitly requested by user as a standalone global skill",
+      "plugin": "frontend-design@claude-plugins-official",
+      "version": "1.1.1",
+      "source": "~/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1/skills/frontend-design",
+      "destination": "common/skills/frontend-design",
+      "imported_on": "2026-11-16",
+      "source_sha256": {
+        "LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "SKILL.md": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+      }
+    }
+  }
+}

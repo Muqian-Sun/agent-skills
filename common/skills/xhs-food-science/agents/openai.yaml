@@ -1,0 +1,4 @@
+interface:
+  display_name: "食材科普图文"
+  short_description: "研究同类食材博主，把知识写成读者能认、能比、能选、能用的图文"
+  default_prompt: "使用 $xhs-food-science 研究同类食材图文，并据此创作或审阅当前稿件。"

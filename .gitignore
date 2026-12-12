@@ -8,3 +8,12 @@
 
 # skill 的本地补充（如 git-workflow 里一律 squash 的团队仓库名单），含内部信息，不进版本库
 local.md
+
+# 本机安装状态、备份和导出，不进入版本库
+.local/
+__pycache__/
+*.pyc
+.venv/
+
+# 本机项目清单（含本机路径与项目绑定），不进入版本库
+projects.json

@@ -1,0 +1,4 @@
+interface:
+  display_name: "音乐驱动微缩唱片视频"
+  short_description: "为每首歌构思独有画风，从唱片机全景定稿、带声试片到可编辑工程交付"
+  default_prompt: "使用 $music-diorama-video，根据这首歌自由构思画风，制作一条微缩唱片机视频。"

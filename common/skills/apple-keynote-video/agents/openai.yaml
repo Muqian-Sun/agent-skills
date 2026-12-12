@@ -1,0 +1,4 @@
+interface:
+  display_name: "苹果风 Keynote 视频制作"
+  short_description: "用纯暗 OLED 极简审美、动态字体、景深移焦、Magic Move 与 iOS 26 液态玻璃制作苹果风演示与课程视频"
+  default_prompt: "使用 $apple-keynote-video，按苹果发布会极简高级感与克制镜头语言制作或优化这条视频。"

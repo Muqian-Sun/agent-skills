@@ -1,0 +1,17 @@
+{
+  "source_hashes": {
+    "common/RULES.md": "d69e890eabcb800e4b56ef469ffaf861298ea021db43e34eb3cc614928ce13b7",
+    "CLIENTS.md": "7d9443aa7cb9ed7169e9bececb240ccc70700c97040e946bd02211c2893dfa66",
+    "installation_registry": "769790ee445a6de3760e62384f9c73523283dff229832c2ba648dfa5af0f873e"
+  },
+  "rules": {
+    "claude": "e803101bbb4512e4534afd3ed31e1262250141dd96f942d80983154cba1cb261",
+    "codex": "5697d5709f9f13f535322209a5ea56ebdf2f01e26d2ef24ec0744640d7aec813",
+    "cursor": "a275dac49a8766e9346693f17edc6d7cd9b76962f588e54eb8ebb13d6db7870d",
+    "grok": "826bcd70cc619e392ffe42eb4d4a6d6ebcbb3c8fc819e4486ae500810ca65b98",
+    "zcode": "28b70b556803251b4ba90f44f073779f0b922578a6082802524aec20242036d5",
+    "antigravity": "4ec9c5b51bc2a43bedf61c3fec088134ec5aef7b27aaaa3880a24a686f9b812f"
+  },
+  "reviewer": "Antigravity：升级 common/RULES.md「算法」章节（触发域、四级查用阶梯、动工前核查门禁与 1 轮返工熔断），6 端成品同步更新并将 refs 路径泛化为 ~/ 形式，clients.py 将 douyin-interest-card-cli 与 douyin-open-cli 加入 keep。",
+  "reviewed_at": "2026-12-12T02:32:13.746079+00:00"
+}
